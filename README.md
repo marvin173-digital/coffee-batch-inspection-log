@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Coffee Quality Intelligence
 ## Coffee Batch Inspection Log & Quality Monitoring System
 
@@ -222,3 +223,6 @@ Potential future development includes:
 ---
 
 *Developed as a practical full-stack software engineering project focused on coffee batch inspection, quality monitoring, database integration, and cloud deployment.*
+=======
+# coffee-batch-inspection-log
+>>>>>>> 1ebd2dab80e192bf9d867ae7e78588a9229c6184
